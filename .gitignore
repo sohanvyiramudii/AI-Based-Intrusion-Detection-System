@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.zip
+models_old/
+v1 photo/
+.env
+.env.*
+!.env.example
+.ipynb_checkpoints/
+models/processed_data.pkl
+!models/tabnet_model.zip
